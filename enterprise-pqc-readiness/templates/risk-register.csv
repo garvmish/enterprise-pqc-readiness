@@ -1,0 +1,1 @@
+risk_id,asset_id,risk_description,threat_scenario,data_sensitivity,confidentiality_lifetime,external_exposure,public_key_dependency,business_criticality,migration_lead_time,supplier_readiness,confidence,priority,mitigation,owner,target_date,status,evidence
